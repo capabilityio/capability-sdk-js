@@ -3,7 +3,7 @@
   "version": "0.12.2",
   "description": "Capability SDK for Node.js",
   "dependencies": {
-    "joi": "17.3.0",
+    "joi": "18.2.1",
     "capability-uri": "0.4.1",
     "concat-stream": "2.0.0"
   },
